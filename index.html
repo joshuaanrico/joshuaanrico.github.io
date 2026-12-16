@@ -189,49 +189,8 @@
                  Screenshot: <div class="slide" data-caption="..."><img src="img/emberhawk-1.png" alt="..." loading="lazy"></div>
                  Clip (muted loop, 10 to 20 s): <div class="slide" data-caption="..."><video src="img/emberhawk-offline.mp4" muted loop playsinline preload="metadata"></video></div> -->
             <div class="slides">
-            <div class="slide" data-caption="Illustration of the offline flow: download once, then maps and routes work without a network.">
-            <svg viewBox="0 0 560 360" role="img" aria-label="Illustration of a contour map with a route from a home to a safer place, and an area pack where every file has been verified for offline use.">
-              <rect class="ill-bg" x="0" y="0" width="560" height="360" rx="10"/>
-              <g class="ill-stroke-muted" stroke-width="1" opacity=".55">
-                <path d="M-10 70 C 80 40, 160 110, 260 80 S 420 30, 570 70"/>
-                <path d="M-10 110 C 90 80, 170 150, 270 120 S 430 70, 570 110"/>
-                <path d="M-10 150 C 100 125, 180 190, 280 160 S 440 115, 570 150"/>
-                <path d="M-10 195 C 110 170, 190 230, 290 205 S 450 160, 570 195"/>
-                <path d="M-10 240 C 120 215, 200 270, 300 250 S 460 205, 570 240"/>
-                <path d="M-10 285 C 130 262, 210 310, 310 292 S 470 250, 570 285"/>
-              </g>
-              <path class="ill-signal-wash" d="M410 40 C 470 30, 545 60, 545 110 C 545 160, 500 175, 455 160 C 410 145, 380 70, 410 40 Z"/>
-              <path class="ill-stroke-signal" d="M410 40 C 470 30, 545 60, 545 110 C 545 160, 500 175, 455 160 C 410 145, 380 70, 410 40 Z" stroke-width="1.5" stroke-dasharray="5 4"/>
-              <text class="ill-text" x="452" y="104" style="fill:var(--signal);font-weight:600">Fire estimate</text>
-              <path class="ill-stroke-accent draw" pathLength="1" d="M118 118 C 150 160, 140 200, 190 222 S 270 236, 300 268" stroke-width="4" stroke-linecap="round"/>
-              <circle class="ill-surface" cx="118" cy="118" r="11" stroke="var(--ink)" stroke-width="2"/>
-              <path class="ill-ink" d="M112 121v-5l6-5 6 5v5z"/>
-              <g class="pop" style="--d:1.2s">
-                <circle class="ill-ok" cx="300" cy="268" r="11"/>
-                <path d="M295 268l3.5 3.5 6.5-7" stroke="var(--surface)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-                <text class="ill-text-ink" x="318" y="273">Safer place</text>
-              </g>
-              <rect class="ill-surface" x="20" y="300" width="262" height="44" rx="10"/>
-              <text class="ill-text-ink" x="34" y="320" style="font-size:12px">Area pack ready offline</text>
-              <text class="ill-text" x="34" y="335" style="font-size:11px">8 of 8 files checked</text>
-              <g>
-                <rect class="ill-ok" x="178" y="314" width="10" height="16" rx="2"/>
-                <rect class="ill-ok" x="190" y="314" width="10" height="16" rx="2"/>
-                <rect class="ill-ok" x="202" y="314" width="10" height="16" rx="2"/>
-                <rect class="ill-ok" x="214" y="314" width="10" height="16" rx="2"/>
-                <rect class="ill-ok" x="226" y="314" width="10" height="16" rx="2"/>
-                <rect class="ill-ok" x="238" y="314" width="10" height="16" rx="2"/>
-                <rect class="ill-ok pop" style="--d:1.3s" x="250" y="314" width="10" height="16" rx="2"/>
-                <rect class="ill-ok pop" style="--d:1.45s" x="262" y="314" width="10" height="16" rx="2"/>
-              </g>
-              <g>
-                <rect class="ill-surface" x="420" y="300" width="120" height="44" rx="10"/>
-                <path class="ill-stroke-muted" d="M436 321c8-7 20-7 28 0M441 326c5-4 13-4 18 0" stroke-width="2" stroke-linecap="round"/>
-                <circle class="ill-muted" cx="450" cy="331" r="2"/>
-                <path class="ill-stroke-signal" d="M437 335L463 313" stroke-width="2.2" stroke-linecap="round"/>
-                <text class="ill-text-ink" x="474" y="326" style="font-size:12px">No signal</text>
-              </g>
-            </svg>
+            <div class="slide" data-caption="Phone offline, 20 seconds: mark where you see the fire, describe the wind, get a time estimate, then compare your ways out. Public landmark address.">
+              <img src="img/emberhawk-offline-clip.webp" alt="Short looping screen recording of Emberhawk on a phone with no signal: marking a fire on the downloaded map, setting the wind, the estimate that fire could reach home in about 16 minutes, then three ways out on the map." width="360" height="733" loading="lazy">
             </div>
             <div class="slide" data-caption="Setup: welcome screen, choosing an address, then the local terrain and vegetation context. Shown with a public landmark address.">
               <img src="img/emberhawk-setup.webp" alt="Three Emberhawk phone screens: the welcome screen, the address picker with a map, and the Your place screen describing the slope and nearby bush." width="1680" height="1080" loading="lazy">
@@ -239,8 +198,14 @@
             <div class="slide" data-caption="Confirming the roads you would use to leave, then the offline pack screen with the device offline.">
               <img src="img/emberhawk-ways-out.webp" alt="Two Emberhawk phone screens: a map with two ways out to confirm, and the offline pack screen with the status badge showing Offline." width="1680" height="1080" loading="lazy">
             </div>
+            <div class="slide" data-caption="With no signal: mark the fire on the downloaded map, set the wind, and the app estimates how soon fire could reach your home.">
+              <img src="img/emberhawk-fire.webp" alt="Three Emberhawk phone screens marked Offline: a fire marked on the downloaded map 1.4 km from home, a wind compass set to north westerly, and an estimate that fire could reach home in about 16 minutes." width="1680" height="1080" loading="lazy">
             </div>
-            <figcaption>Illustration of the offline flow: download once, then maps and routes work without a network.</figcaption>
+            <div class="slide" data-caption="Still offline: the home screen, three ways out compared against the fire and wind, and CFA shelter advice saved on the phone.">
+              <img src="img/emberhawk-offline.webp" alt="Three Emberhawk phone screens marked Offline: the home screen with an emergency button, a map comparing three ways out, and the If you cannot leave screen with Call 000 and CFA advice." width="1680" height="1080" loading="lazy">
+            </div>
+            </div>
+            <figcaption>Phone offline, 20 seconds: mark where you see the fire, describe the wind, get a time estimate, then compare your ways out. Public landmark address.</figcaption>
           </figure>
           <div class="reveal">
             <p class="kind"><b>02</b>University industry project</p>
